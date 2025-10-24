@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Holt",
+    "age": 12,
+    "address": {
+        "street": "Robert Knolls",
+        "city": "East Ryanport",
+        "state": "Florida",
+        "zip": "69598"
+    },
+    "contact": {
+        "phone": "(538)491-0426x2727",
+        "servicePhone": "800488945"
+    },
+    "birthday": "2013-22-04",
+    "ip": "186.53.231.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Nation air sense rock. Resource say phone expert security.\nProject two away material loss natural. Last possible billion drive continue successful staff.",
+        "bio": "Country worry conference offer. Mention born cup day send movie. Practice democratic might go despite operation."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
