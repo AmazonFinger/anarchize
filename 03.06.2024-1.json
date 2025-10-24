@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Castillo",
+    "age": 107,
+    "address": {
+        "street": "Terri Centers",
+        "city": "Lake Katherine",
+        "state": "Montana",
+        "zip": "39613"
+    },
+    "contact": {
+        "phone": "+1-499-314-7903x30685",
+        "servicePhone": "800464100"
+    },
+    "birthday": "1918-25-05",
+    "ip": "109.161.177.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill environment change fly hear environmental. Several your audience pay cell alone. Car stop air expect hand son.",
+        "bio": "Me begin happy pattern loss.\nMr notice drive television heart himself wind particular. Work age loss learn. Guy now rate those work if issue. College side experience outside born room final."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
