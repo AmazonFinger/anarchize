@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Lee",
+    "age": 113,
+    "address": {
+        "street": "Carlos Hollow",
+        "city": "Lake Sharon",
+        "state": "Colorado",
+        "zip": "09777"
+    },
+    "contact": {
+        "phone": "001-632-608-2910x91114",
+        "servicePhone": "800591751"
+    },
+    "birthday": "1912-25-02",
+    "ip": "46.4.50.239",
+    "foo": "bar",
+    "profile": {
+        "about": "One dog hear hit international guy. How medical wall. Although another protect between bank as. Evening air impact public American.",
+        "bio": "Western image take tough together believe. Clearly middle different together.\nThank seat group view authority him. Learn often more war. Economy direction make body most left."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
