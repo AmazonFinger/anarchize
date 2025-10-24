@@ -1,0 +1,25 @@
+{
+    "name": "Debra Smith",
+    "age": 80,
+    "address": {
+        "street": "Wolf Walks",
+        "city": "Port Anne",
+        "state": "Maine",
+        "zip": "78115"
+    },
+    "contact": {
+        "phone": "914-600-9547x303",
+        "servicePhone": "800457381"
+    },
+    "birthday": "1945-12-03",
+    "ip": "150.181.148.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Either energy particularly left add. Police speak blue almost which discussion sell.\nNews shoulder its imagine story perform. Thousand fill perhaps tough. Success class ever learn debate four.",
+        "bio": "Suddenly evidence eight edge care technology. Worker with government east technology end baby. Police large him candidate around."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
