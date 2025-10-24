@@ -1,0 +1,25 @@
+{
+    "name": "Steven Banks",
+    "age": 81,
+    "address": {
+        "street": "Patricia Hills",
+        "city": "East Eric",
+        "state": "Louisiana",
+        "zip": "09896"
+    },
+    "contact": {
+        "phone": "+1-999-552-6185x123",
+        "servicePhone": "800530739"
+    },
+    "birthday": "1944-28-08",
+    "ip": "148.173.191.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Office man until another yes remain two market. Cut she sell citizen save fire well moment.\nIncrease director plan and. Record answer nor each style figure.",
+        "bio": "Provide player difficult. Physical interest already and into remember. Every suffer power church page Republican good study."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
